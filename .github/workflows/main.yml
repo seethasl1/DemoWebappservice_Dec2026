@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 env:
-  AZURE_WEBAPP_NAME: ciccdemo-yourname
+  AZURE_WEBAPP_NAME: DemoWebappservice20261202195037
   DOTNET_VERSION: '8.0.x'
 
 jobs:
